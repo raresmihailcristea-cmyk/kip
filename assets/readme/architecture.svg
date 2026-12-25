@@ -14,7 +14,7 @@
 
   <!-- Outer Privacy Boundary Box -->
   <rect x="48" y="94" width="1104" height="292" rx="16" fill="#FCFBF7" stroke="#C83E2B" stroke-width="2" stroke-dasharray="10 6"/>
-  <rect x="72" y="80" width="388" height="28" rx="6" fill="#C83E2B"/>
+  <rect x="72" y="80" width="448" height="28" rx="6" fill="#C83E2B"/>
   <text x="88" y="100" fill="#FAF7F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">YOUR DEVICE BOUNDARY · ZERO SERVERS</text>
 
   <!-- Stage 01: Capture & Ingest -->
@@ -42,7 +42,7 @@
     <text x="20" y="116" fill="#FAF7F0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Tables &amp; QR Sanitizer</text>
     <text x="20" y="150" fill="#FAF7F0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Annotation v2 Studio</text>
     <text x="20" y="184" fill="#FAF7F0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Auto-Redaction Rules</text>
-    <text x="20" y="214" fill="#B8B0A2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">Apple Speech · Smart Intents</text>
+    <text x="20" y="214" fill="#B8B0A2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">Apple Speech · Intents</text>
   </g>
 
   <!-- Arrow 2 -> 3 -->
