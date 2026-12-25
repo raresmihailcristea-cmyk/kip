@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="hero-title hero-desc">
+  <title id="hero-title">Kip — 100% On-Device Clipboard, Capture Studio, Vision OCR and AES-256 Vault</title>
+  <desc id="hero-desc">Kip Swiss Archival editorial hero banner for macOS, iPhone, and iPadOS highlighting local-only clipboard history, Capture v2, Scrolling Stitch, Annotation v2, Spatial Vision OCR, and Private Vault.</desc>
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#191816"/>
+      <stop offset="100%" stop-color="#11100F"/>
+    </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E04F3A"/>
+      <stop offset="100%" stop-color="#C83E2B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="380" rx="22" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="21" fill="none" stroke="#302D29" stroke-width="1.5"/>
+
+  <!-- Subtle architectural index rule -->
+  <rect x="56" y="48" width="5" height="284" rx="2.5" fill="url(#accentBar)"/>
+
+  <!-- Left Title & Value Column -->
+  <g id="title-block" transform="translate(86 52)">
+    <rect x="0" y="0" width="332" height="32" rx="6" fill="#272421" stroke="#3D3833" stroke-width="1"/>
+    <circle cx="18" cy="16" r="5" fill="#C83E2B"/>
+    <text x="34" y="22" fill="#E8E2D4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" letter-spacing="1.2">100% ON-DEVICE · ZERO CLOUD</text>
+
+    <text x="0" y="114" fill="#FAF7F0" font-family="Georgia, 'Times New Roman', serif" font-size="76" font-weight="700" letter-spacing="-1.5">Kip</text>
+    <text x="152" y="114" fill="#A7A094" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="22" font-weight="600">v2.0</text>
+
+    <text x="0" y="160" fill="#F4F1EA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="26" font-weight="600">Private Clipboard, Capture Studio &amp; Vision OCR</text>
+    <text x="0" y="194" fill="#B6AFA3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="400">Freeze-screen capture, scrolling stitch, 13 annotation tools,</text>
+    <text x="0" y="222" fill="#B6AFA3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" font-weight="400">spatial OCR &amp; AES-256 Vault — natively on Mac, iPhone &amp; iPad.</text>
+
+    <!-- Bottom Platform & Architecture Stamps -->
+    <g transform="translate(0 250)">
+      <rect x="0" y="0" width="146" height="34" rx="7" fill="#23211E" stroke="#3B3732"/>
+      <text x="16" y="23" fill="#F4F1EA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600">macOS 14+</text>
+
+      <rect x="160" y="0" width="186" height="34" rx="7" fill="#23211E" stroke="#3B3732"/>
+      <text x="176" y="23" fill="#F4F1EA" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600">iOS &amp; iPadOS 17+</text>
+
+      <rect x="360" y="0" width="196" height="34" rx="7" fill="#2E1C19" stroke="#C83E2B"/>
+      <text x="376" y="23" fill="#F6C8C0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">Universal App</text>
+    </g>
+  </g>
+
+  <!-- Right Reserved Subject Box (composed into hero.png with real 2B transparent squircle icon + archival cards) -->
+  <g id="hero-subject-slot" transform="translate(768 44)">
+    <rect x="0" y="0" width="376" height="292" rx="18" fill="#211F1C" stroke="#35312C" stroke-width="1.2"/>
+    <text x="24" y="34" fill="#9E978B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" font-weight="700" letter-spacing="1.0">ARCHIVE · 01–03</text>
+    <rect x="24" y="236" width="328" height="34" rx="7" fill="#181715" stroke="#2F2C28"/>
+    <text x="40" y="259" fill="#D8D2C6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="600">⌘⇧V Palette · ⌘⌥⇧4 Capture</text>
+  </g>
+</svg>

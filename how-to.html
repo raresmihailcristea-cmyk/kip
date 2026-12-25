@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Use Kip — macOS, iPhone & iPadOS Guide</title>
+  <link rel="icon" type="image/png" href="./assets/site/kip-icon.png">
+  <style>
+  :root {
+    --bg: #F4F1EA;
+    --surface: #FCFBF7;
+    --well: #EAE4D7;
+    --ink: #161513;
+    --muted: #5C564D;
+    --rule: #D6CFC1;
+    --accent: #C83E2B;
+    --accent-wash: rgba(200, 62, 43, 0.10);
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #161513;
+      --surface: #1F1D1A;
+      --well: #272420;
+      --ink: #F4F1EA;
+      --muted: #ABA396;
+      --rule: #332F2A;
+      --accent: #E25541;
+      --accent-wash: rgba(226, 85, 65, 0.14);
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  header.site-nav {
+    border-bottom: 1px solid var(--rule);
+    background: var(--surface);
+  }
+  .nav-inner, main, footer {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    min-height: 64px;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--ink);
+    font: 700 20px/1 Georgia, serif;
+  }
+  .brand img { width: 34px; height: 34px; border-radius: 8px; }
+  .brand .ver {
+    font: 600 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: var(--muted);
+    border: 1px solid var(--rule);
+    padding: 3px 6px;
+    border-radius: 4px;
+  }
+  nav.links { display: flex; gap: 18px; flex-wrap: wrap; font-size: 14px; font-weight: 500; }
+  nav.links a { color: var(--muted); }
+  nav.links a[aria-current="page"], nav.links a:hover { color: var(--accent); }
+  main { padding-top: 40px; padding-bottom: 64px; }
+  h1 { font: 700 38px/1.15 Georgia, serif; letter-spacing: -0.02em; margin: 0 0 12px; }
+  h2 { font: 700 22px/1.25 Georgia, serif; margin: 36px 0 12px; border-left: 3px solid var(--accent); padding-left: 12px; }
+  h3 { font: 600 16px/1.3 -apple-system, BlinkMacSystemFont, sans-serif; margin: 0 0 6px; }
+  p, li { max-width: 68ch; }
+  .pill {
+    display: inline-block;
+    font: 700 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-wash);
+    border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent);
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin-bottom: 14px;
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 28px;
+    align-items: center;
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 16px;
+    padding: 28px;
+  }
+  @media (max-width: 680px) { .hero-grid { grid-template-columns: 1fr; } }
+  .hero-icon { width: 136px; height: 136px; }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 14px;
+    margin-top: 16px;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 18px;
+  }
+  .stamp {
+    font: 700 11px/1 ui-monospace, SFMono-Regular, Menlo, monospace;
+    color: var(--accent);
+    margin-bottom: 6px;
+    display: block;
+  }
+  .muted { color: var(--muted); font-size: 14px; }
+  .price-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .price-card {
+    background: var(--surface);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    padding: 18px;
+  }
+  .price-card.featured {
+    border-color: var(--accent);
+    background: var(--accent-wash);
+  }
+  .price { font: 700 24px/1.2 -apple-system, sans-serif; font-variant-numeric: tabular-nums; margin: 8px 0 4px; }
+  .cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 18px; }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 18px;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    border: 1px solid var(--rule);
+    background: var(--surface);
+    color: var(--ink);
+  }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn:hover { text-decoration: none; opacity: 0.92; }
+  code, kbd {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.9em;
+    background: var(--well);
+    border: 1px solid var(--rule);
+    border-radius: 5px;
+    padding: 1px 6px;
+  }
+  footer {
+    border-top: 1px solid var(--rule);
+    padding-top: 22px;
+    padding-bottom: 40px;
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+</style>
+</head>
+<body>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="./index.html">
+        <img src="./assets/site/kip-icon.png" alt="Kip app icon">
+        <span>Kip</span>
+        <span class="ver">2.0</span>
+      </a>
+      <nav class="links" aria-label="Primary"><a href="./index.html">Overview</a><a href="./how-to.html" aria-current="page">How to Use</a><a href="./support.html">Support</a><a href="./privacy.html">Privacy</a><a href="./privacy-choices.html">Privacy Choices</a><a href="./compliance.html">Compliance</a></nav>
+    </div>
+  </header>
+  <main>
+  <span class="pill">Quick Start Guide</span>
+  <h1>How to Use Kip</h1>
+  <p class="muted">Step-by-step instructions for macOS 14+, iPhone, and iPadOS 17+ — all running 100% locally on your device.</p>
+
+  <h2>On Mac (macOS 14+)</h2>
+  <ol>
+    <li><strong>Open the Command Palette:</strong> Press <kbd>⌘⇧V</kbd> from any app or click the Kip Menu Bar icon. Press <kbd>⌘1</kbd>–<kbd>⌘9</kbd> to paste recent clips instantly.</li>
+    <li><strong>Capture v2 (Freeze Screen, Window &amp; 6× Magnifier):</strong> Press <kbd>⌘⌥⇧4</kbd> or click <strong>Capture</strong>. Switch between <strong>Region</strong>, <strong>Window</strong>, <strong>Scroll</strong>, or <strong>Recapture</strong> in the top floating bar.</li>
+    <li><strong>Live Scrolling Capture:</strong> Choose <strong>Scroll</strong>, draw around a scrollable page or chat, scroll down smoothly, and click <strong>Finish</strong> — Kip detects vertical pixel overlap and stitches frames automatically.</li>
+    <li><strong>Quick Access &amp; Annotation v2:</strong> Drag the post-capture thumbnail straight into Mail, Notes, or Finder, click <strong>Pin</strong> for a floating reference window, or click <strong>Annotate</strong> for 13 tools and Presentation Background Frames.</li>
+    <li><strong>Instant Vision OCR:</strong> Press <kbd>⌘⌥⇧O</kbd> to extract text, clickable URLs, or Markdown/CSV tables directly from any area of your screen.</li>
+  </ol>
+
+  <h2>On iPhone &amp; iPad (iOS / iPadOS 17+)</h2>
+  <ol>
+    <li><strong>1-Tap Capture Well:</strong> Tap <strong>Paste</strong>, <strong>Photo</strong>, <strong>Scan</strong> (Camera Vision OCR), <strong>Note</strong>, or <strong>Voice</strong> (offline multi-language Apple Speech dictation) directly from the Archive bar.</li>
+    <li><strong>Share from Any App:</strong> In Safari, Photos, or Files, tap Share → <strong>Kip</strong> to save text, links, images, or PDFs into your local archive with automatic OCR.</li>
+    <li><strong>Kip Custom Keyboard:</strong> Enable in <em>Settings → General → Keyboard → Keyboards → Add New Keyboard → Kip</em> for 1-tap access to recent clips, Pinboards, and templates anywhere.</li>
+    <li><strong>iPadOS Split View:</strong> Drag the hairline column handles to resize Archive and Inspector columns, or toggle auto-folding Inspector from the top-right toolbar button.</li>
+  </ol>
+
+  <h2>Managing Kip Pro &amp; 3-Day Free Trial</h2>
+  <p>Open <strong>Settings → Kip Pro</strong> on Mac (<kbd>⌘,</kbd>) or the top <strong>Kip Pro</strong> card in Settings on iPhone/iPad to review your 3-day Free Trial, choose Monthly / Yearly / Lifetime, or tap <strong>Restore Purchases</strong>.</p>
+</main>
+  <footer>
+    <span>© 2026 Rares-Mihail Cristea · 100% On-Device · Zero Cloud</span>
+    <span>
+      <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple Standard EULA</a> ·
+      <a href="./privacy.html">Privacy Policy</a> ·
+      <a href="./support.html">Support</a>
+    </span>
+  </footer>
+</body>
+</html>

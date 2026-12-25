@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="124" viewBox="0 0 1200 124" role="img" aria-labelledby="t-02 d-02">
+  <title id="t-02">02 — On-Device Privacy &amp; Vault</title>
+  <desc id="d-02">Apple Vision OCR, Offline Speech, AES-256-GCM Encryption, Auto-Redaction, and POSIX 0600 MCP</desc>
+  <rect width="1200" height="124" rx="16" fill="#161513"/>
+  <rect x="1" y="1" width="1198" height="122" rx="15" fill="none" stroke="#302D29" stroke-width="1.2"/>
+  <rect x="40" y="28" width="66" height="68" rx="10" fill="#C83E2B"/>
+  <text x="73" y="74" text-anchor="middle" fill="#FAF7F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" font-weight="700">02</text>
+  <text x="130" y="64" fill="#FAF7F0" font-family="Georgia, serif" font-size="42" font-weight="700">On-Device Privacy &amp; Vault</text>
+  <text x="130" y="96" fill="#ACA599" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="20" font-weight="400">Apple Vision OCR, Offline Speech, AES-256-GCM Encryption, Auto-Redaction, and POSIX 0600 MCP</text>
+</svg>

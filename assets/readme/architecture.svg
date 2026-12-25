@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="arch-title arch-desc">
+  <title id="arch-title">Kip 100% On-Device Architecture and Privacy Boundary</title>
+  <desc id="arch-desc">Three-stage local pipeline showing Inputs (Clipboard, Capture v2, Scrolling Stitch, Voice, Share Sheet) processed strictly on-device by Apple Vision OCR, Speech, Annotation v2, and Privacy Redaction, stored locally in SwiftData, AES-256-GCM Vault, and optional POSIX 0600 MCP socket with zero cloud egress.</desc>
+
+  <!-- Self-contained Warm Archival Paper surface readable on GitHub Light & Dark -->
+  <rect width="1200" height="430" rx="20" fill="#F4F1EA"/>
+  <rect x="1" y="1" width="1198" height="428" rx="19" fill="none" stroke="#D5CEC0" stroke-width="1.5"/>
+
+  <!-- Header Strip -->
+  <rect x="48" y="34" width="6" height="34" rx="3" fill="#C83E2B"/>
+  <text x="68" y="58" fill="#161513" font-family="Georgia, serif" font-size="30" font-weight="700">Zero-Cloud On-Device Architecture</text>
+  <rect x="868" y="34" width="284" height="36" rx="8" fill="#161513"/>
+  <text x="890" y="58" fill="#FAF7F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">DATA NOT COLLECTED</text>
+
+  <!-- Outer Privacy Boundary Box -->
+  <rect x="48" y="94" width="1104" height="292" rx="16" fill="#FCFBF7" stroke="#C83E2B" stroke-width="2" stroke-dasharray="10 6"/>
+  <rect x="72" y="80" width="388" height="28" rx="6" fill="#C83E2B"/>
+  <text x="88" y="100" fill="#FAF7F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">YOUR DEVICE BOUNDARY · ZERO SERVERS</text>
+
+  <!-- Stage 01: Capture & Ingest -->
+  <g transform="translate(76 128)">
+    <rect width="316" height="232" rx="14" fill="#F4F1EA" stroke="#D5CEC0" stroke-width="1.2"/>
+    <text x="20" y="34" fill="#C83E2B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">01 · CAPTURE</text>
+    <line x1="20" y1="48" x2="296" y2="48" stroke="#DDD6C8" stroke-width="1"/>
+    <text x="20" y="82" fill="#161513" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Clipboard &amp; Paste Stack</text>
+    <text x="20" y="116" fill="#161513" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Capture v2 &amp; Window</text>
+    <text x="20" y="150" fill="#161513" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Live Scrolling Stitch</text>
+    <text x="20" y="184" fill="#161513" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Camera OCR &amp; Voice</text>
+    <text x="20" y="214" fill="#5A544B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">Share Sheet · Keyboard</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <path d="M 398 244 L 434 244" stroke="#C83E2B" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="432,236 446,244 432,252" fill="#C83E2B"/>
+
+  <!-- Stage 02: Local Intelligence -->
+  <g transform="translate(448 128)">
+    <rect width="320" height="232" rx="14" fill="#161513"/>
+    <text x="20" y="34" fill="#E86552" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">02 · LOCAL ENGINE</text>
+    <line x1="20" y1="48" x2="300" y2="48" stroke="#322E2A" stroke-width="1"/>
+    <text x="20" y="82" fill="#FAF7F0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Spatial Vision OCR</text>
+    <text x="20" y="116" fill="#FAF7F0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Tables &amp; QR Sanitizer</text>
+    <text x="20" y="150" fill="#FAF7F0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Annotation v2 Studio</text>
+    <text x="20" y="184" fill="#FAF7F0" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Auto-Redaction Rules</text>
+    <text x="20" y="214" fill="#B8B0A2" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">Apple Speech · Smart Intents</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <path d="M 774 244 L 810 244" stroke="#C83E2B" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="808,236 822,244 808,252" fill="#C83E2B"/>
+
+  <!-- Stage 03: Encrypted Storage & Handoff -->
+  <g transform="translate(824 128)">
+    <rect width="300" height="232" rx="14" fill="#F4F1EA" stroke="#D5CEC0" stroke-width="1.2"/>
+    <text x="20" y="34" fill="#C83E2B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" font-weight="700">03 · LOCAL VAULT</text>
+    <line x1="20" y1="48" x2="280" y2="48" stroke="#DDD6C8" stroke-width="1"/>
+    <text x="20" y="82" fill="#161513" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• SwiftData SQLite</text>
+    <text x="20" y="116" fill="#161513" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• AES-256-GCM Vault</text>
+    <text x="20" y="150" fill="#161513" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• Touch ID / Face ID</text>
+    <text x="20" y="184" fill="#161513" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="21" font-weight="600">• .kipbackup / AREC</text>
+    <text x="20" y="214" fill="#5A544B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">Local 0600 MCP · Widgets</text>
+  </g>
+</svg>

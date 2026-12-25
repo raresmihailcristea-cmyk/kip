@@ -1,0 +1,4 @@
+Hybrid SVG Composition Source Spec — Kip Public README Hero (1200x380)
+Subject Layer: Authentic transparent macOS Apple HIG squircle icon (2B Obsidian + Light Stack, 1024x1024 RGBA) sourced directly from Kip's compiled asset catalog (zero stock art, zero text baked into raster).
+Layout Layer: Deterministic Swiss Archival Editorial SVG (assets/readme/source/hero-layout.svg) using Warm Obsidian Charcoal (#161513), Warm Cotton Paper (#F4F1EA), International Vermilion (#C83E2B), and Warm Slate (#A7A094) with system typography and >= 20 SVG-unit body labels.
+Published Output: Verified flattened PNG at assets/readme/hero.png (1200x380 @2x downsampled cleanly for crisp rendering on GitHub Light & Dark themes).
