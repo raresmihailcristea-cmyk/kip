@@ -189,28 +189,36 @@
   <main>
   <span class="pill">Support &amp; FAQ</span>
   <h1>Kip Support</h1>
-  <p>Need assistance, want to report an issue, or have a privacy/compliance inquiry? Reach us directly via the <a id="kip-support-contact" href="https://github.com/raresmihailcristea-cmyk/kip/issues">Kip Support Issue Tracker</a>.</p>
+  <p>Need assistance, want to report an issue, or have a privacy/compliance inquiry across macOS, iOS, iPadOS, Windows, or Android? Reach us directly via the <a id="kip-support-contact" href="https://github.com/raresmihailcristea-cmyk/kip/issues">Kip Support Issue Tracker</a>.</p>
 
   <h2>Frequently Asked Questions</h2>
   <div class="cards">
     <div class="card">
       <h3>macOS Screen Recording or Direct Paste</h3>
-      <p class="muted">For Capture v2, Scrolling Stitch, and OCR, enable Kip in <strong>System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording</strong>. For direct paste into the active app, enable <strong>Accessibility</strong> (copying to clipboard works without it).</p>
+      <p class="muted">For Capture v2, Scrolling Stitch, and OCR, enable Kip in <strong>System Settings → Privacy &amp; Security → Screen &amp; System Audio Recording</strong>. For direct paste into the active app, enable <strong>Accessibility</strong>.</p>
+    </div>
+    <div class="card">
+      <h3>Windows OCR Language Packs &amp; Elevated Apps</h3>
+      <p class="muted">Kip uses Windows built-in <code>Windows.Media.Ocr</code> packs (manage under <strong>Windows Settings → Time &amp; Language → Language &amp; Region</strong>). Due to Windows UIPI security, direct keystroke paste into Administrator terminals copies to clipboard so manual <code>Ctrl+V</code> works immediately.</p>
+    </div>
+    <div class="card">
+      <h3>Android Custom Keyboard &amp; Clipboard Access</h3>
+      <p class="muted">Enable <strong>Kip Keyboard</strong> under <strong>Settings → System → Keyboard</strong> to insert clips anywhere in one tap. Android 10+ restricts silent background clipboard reads, so use the 1-tap Paste button, Share Target, Quick Settings Tile, or Home Widget.</p>
     </div>
     <div class="card">
       <h3>Offline Voice Dictation Languages</h3>
-      <p class="muted">Kip uses Apple's on-device Speech packs. Download additional offline languages in macOS <strong>System Settings → Keyboard → Dictation</strong> or iOS <strong>Settings → General → Keyboard → Dictation Languages</strong>.</p>
+      <p class="muted">Download additional offline speech languages in macOS/iOS <strong>Dictation Languages</strong>, Windows <strong>Speech Settings</strong>, or Android <strong>Speech Services by Google → Offline speech recognition</strong>.</p>
     </div>
     <div class="card">
-      <h3>Restore Purchases Across Mac, iPhone &amp; iPad</h3>
-      <p class="muted">Make sure all devices are signed into the same Apple Account, then open <strong>Settings → Kip Pro</strong> and tap <strong>Restore Purchases</strong>. Family Sharing is supported on Yearly and Lifetime plans.</p>
+      <h3>Restore Purchases &amp; Manage Subscriptions</h3>
+      <p class="muted">Open <strong>Settings → Kip Pro → Restore Purchases</strong> on any signed-in device. Manage subscriptions anytime via <a href="https://apps.apple.com/account/subscriptions">Apple Account Subscriptions</a>, <a href="https://account.microsoft.com/services">Microsoft Account Services</a>, or <a href="https://play.google.com/store/account/subscriptions">Google Play Subscriptions</a>. Saved clips stay readable and exportable forever.</p>
     </div>
     <div class="card">
-      <h3>Cancel or Manage Subscriptions</h3>
-      <p class="muted">Manage or cancel anytime via <strong>Settings → Kip Pro → Manage Subscription</strong> or directly at <a href="https://apps.apple.com/account/subscriptions">Apple Account Subscriptions</a>. All saved clips remain readable and exportable forever.</p>
+      <h3>Moving Backups Between Platforms</h3>
+      <p class="muted">Export a password-protected <code>.kipbackup</code> archive (AES-256-GCM encrypted) from Settings on macOS, iOS, Windows, or Android and import it locally on any other Kip device — zero cloud servers required.</p>
     </div>
   </div>
-</main>
+  </main>
   <footer>
     <span>© 2026 Rares-Mihail Cristea · 100% On-Device · Zero Cloud</span>
     <span>

@@ -191,14 +191,14 @@
   <h1>Accessibility &amp; Regulatory Compliance</h1>
 
   <h2>Accessibility Statement (EAA / EN 301 549 Chapter 11 / WCAG 2.1 AA)</h2>
-  <p>Kip is engineered natively with SwiftUI and AppKit on macOS, iPhone, and iPadOS. It supports VoiceOver labels and grouped controls, Dynamic Type / Larger Text, WCAG 2.1 AA Light &amp; Dark contrast across both Swiss Archival Editorial and Precision Obsidian registers, monospaced catalog stamps for differentiation without color alone, Reduced Motion preferences, and full keyboard navigation.</p>
+  <p>Kip is engineered natively across all four platforms: SwiftUI/AppKit on macOS, iOS &amp; iPadOS; Tauri v2 + React/Tailwind with semantic ARIA roles and keyboard navigation on Windows 10/11; and Jetpack Compose + Material 3 with TalkBack semantics and <code>&gt;= 48dp</code> touch targets on Android 10+. All platforms enforce WCAG 2.1 AA Light &amp; Dark contrast across both Swiss Archival Editorial and Precision Obsidian registers, monospaced catalog stamps for non-color differentiation, and Reduced Motion support.</p>
 
   <h2>AI Transparency (EU AI Act Article 50)</h2>
-  <p>Kip performs deterministic, on-device text recognition and speech transcription exclusively via Apple's native Vision and Speech system frameworks. Kip does not connect to external generative LLM APIs or generate synthetic media; users directly inspect and approve all captured and extracted outputs.</p>
+  <p>Kip performs deterministic, on-device text recognition and speech transcription exclusively via native local frameworks (Apple Vision &amp; Speech, Windows.Media.Ocr, and bundled ML Kit on-device). Kip does not connect to external generative LLM APIs or generate synthetic media; users directly inspect and approve all captured and extracted outputs.</p>
 
   <h2>EU GPSR &amp; Digital Services Act (DSA)</h2>
   <p>For product safety, accessibility feedback, or regulatory correspondence under Regulation (EU) 2023/988 (GPSR) and Regulation (EU) 2022/2065 (DSA), please contact the developer (Rares-Mihail Cristea) via the <a href="./support.html">Kip Support page</a>.</p>
-</main>
+  </main>
   <footer>
     <span>© 2026 Rares-Mihail Cristea · 100% On-Device · Zero Cloud</span>
     <span>

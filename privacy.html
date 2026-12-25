@@ -189,26 +189,26 @@
   <main>
   <span class="pill">Data Not Collected</span>
   <h1>Kip Privacy Policy</h1>
-  <p class="muted">Last updated: December 25, 2026 · Applies to Kip for macOS, iPhone, and iPadOS (<code>ro.kip.app</code>).</p>
+  <p class="muted">Last updated: December 26, 2026 · Applies to Kip for macOS, iPhone, iPadOS, Windows 10/11, and Android 10+ (<code>ro.kip.app</code> / <code>RaresCristea.KipClipboardCapture</code>).</p>
 
   <h2>1. Zero Cloud · Data Not Collected</h2>
-  <p>Kip operates 100% on-device. We do not collect, transmit, store, sell, or share your clipboard history, screenshots, OCR text, voice recordings, notes, analytics, or personal identifiers. There are no user accounts, third-party analytics SDKs, or advertising trackers.</p>
+  <p>Kip operates 100% on-device across every platform. We do not collect, transmit, store, sell, or share your clipboard history, screenshots, OCR text, voice recordings, notes, analytics, crash logs, or personal identifiers. There are no user accounts, third-party analytics SDKs, or advertising trackers.</p>
 
   <h2>2. Local Storage, OCR &amp; Speech Processing</h2>
-  <p>All clips, images, pinboards, and encrypted AES-256-GCM Private Vault entries are stored exclusively in local storage on your device (and shared strictly locally via Apple App Groups between Kip and its iOS/iPadOS extensions). Vision OCR, QR/barcode detection, and voice note transcription execute locally using Apple system frameworks (Vision and Speech). No media or audio is sent to external AI providers.</p>
+  <p>All clips, images, pinboards, and encrypted AES-256-GCM Private Vault entries are stored exclusively in local storage on your device (SwiftData on Apple platforms, local SQLite FTS5 on Windows, local SQLite FTS4 on Android). OCR, QR/barcode detection, and voice transcription execute strictly on-device using native OS frameworks — Apple Vision &amp; Speech (macOS/iOS/iPadOS), <code>Windows.Media.Ocr</code> &amp; Windows Speech (Windows), and bundled on-device ML Kit &amp; offline Android SpeechRecognizer (Android). No media or audio is sent to external AI providers.</p>
 
   <h2>3. Optional Local Features</h2>
   <ul>
-    <li><strong>Link Previews (Off by Default):</strong> When explicitly enabled in Settings, Kip fetches page metadata directly from the copied HTTPS URL without routing through any developer server.</li>
-    <li><strong>Local MCP Server (Off by Default):</strong> Communicates solely over a POSIX <code>0600</code> Unix domain socket on your own Mac, read-only by default.</li>
+    <li><strong>Link Previews (Off by Default):</strong> When explicitly enabled in desktop Settings, Kip fetches page metadata directly from the copied HTTPS URL without routing through any developer server.</li>
+    <li><strong>Local MCP Server (Off by Default on macOS &amp; Windows):</strong> Communicates strictly locally (POSIX <code>0600</code> Unix socket on macOS / local stdio bridge on Windows), read-only by default, with Private Vault entries permanently excluded.</li>
   </ul>
 
-  <h2>4. Permissions &amp; Purchases</h2>
-  <p>System permissions (Screen Recording, Accessibility, Camera, Photos, Microphone, Speech Recognition, Face ID / Touch ID) are requested only when you invoke the relevant tool and can be revoked anytime in system settings. App Store purchases, 3-day Free Trials, and 3-day Billing Grace Periods are handled solely by Apple via StoreKit 2 (<a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>).</p>
+  <h2>4. Permissions &amp; Store Purchases</h2>
+  <p>System permissions (Screen Recording, Accessibility, Camera, Photos, Microphone, Speech Recognition, Biometrics / Windows Hello) are requested only when you invoke the relevant tool and can be revoked anytime in OS settings. Purchases, 3-day Free Trials, and renewals are processed exclusively by Apple StoreKit 2 (<a href="https://www.apple.com/legal/privacy/">Apple Privacy</a>), Microsoft Store (<a href="https://privacy.microsoft.com/">Microsoft Privacy</a>), or Google Play Billing (<a href="https://policies.google.com/privacy">Google Privacy</a>).</p>
 
   <h2>5. Contact &amp; Data Control</h2>
   <p>Delete clips, empty Trash, clear your Private Vault, or uninstall Kip at any time to remove all local data. See <a href="./privacy-choices.html">User Privacy Choices</a> or contact us via the <a href="./support.html">Kip Support page</a>.</p>
-</main>
+  </main>
   <footer>
     <span>© 2026 Rares-Mihail Cristea · 100% On-Device · Zero Cloud</span>
     <span>
